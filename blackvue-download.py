@@ -12,6 +12,7 @@ import sys
 import time
 
 import requests
+import urllib3
 
 logging.basicConfig(
     format='%(asctime)s - %(levelname)-10s - %(message)s',
